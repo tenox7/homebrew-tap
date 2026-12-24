@@ -8,7 +8,7 @@ cask "enigma" do
   homepage "https://github.com/tenox7/Enigma"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Enigma/Enigma.app"
 end

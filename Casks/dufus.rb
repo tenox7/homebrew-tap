@@ -7,7 +7,7 @@ cask "dufus" do
   desc "SD card and USB disk image writer"
   homepage "https://github.com/tenox7/dufus"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Dufus.app"
 

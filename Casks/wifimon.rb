@@ -7,7 +7,7 @@ cask "wifimon" do
   desc "Wi-Fi network monitor"
   homepage "https://github.com/tenox7/wifimon"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "WifiMon.app"
 

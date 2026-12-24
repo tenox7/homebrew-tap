@@ -7,7 +7,7 @@ cask "rarext" do
   desc "Finder Quick Actions extension for RAR archives"
   homepage "https://github.com/tenox7/rarext"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   pkg "RARExt.pkg"
 

@@ -7,7 +7,7 @@ cask "sng" do
   desc "System and network grapher"
   homepage "https://github.com/tenox7/sng"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "SNG.app"
 

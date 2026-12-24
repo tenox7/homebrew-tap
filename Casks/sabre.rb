@@ -7,7 +7,7 @@ cask "sabre" do
   desc "Fighter plane combat simulator"
   homepage "https://github.com/tenox7/sabreOSX"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Sabre.app"
 end

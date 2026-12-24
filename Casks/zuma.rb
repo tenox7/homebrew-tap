@@ -7,7 +7,7 @@ cask "zuma" do
   desc "Marble-shooter game port (requires Steam game data)"
   homepage "https://github.com/tenox7/ZumaMacOS"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Zuma Portable.app"
 end

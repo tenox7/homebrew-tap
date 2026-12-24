@@ -7,7 +7,7 @@ cask "partmount" do
   desc "Disk image partition mounter"
   homepage "https://github.com/tenox7/partmount"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "PartMount.app"
 

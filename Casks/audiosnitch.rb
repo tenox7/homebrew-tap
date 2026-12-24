@@ -7,7 +7,7 @@ cask "audiosnitch" do
   desc "Monitors which apps are producing audio output"
   homepage "https://github.com/tenox7/audiosnitch"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "AudioSnitch.app"
 
