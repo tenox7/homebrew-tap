@@ -23,6 +23,7 @@ brew install ttycity
 | --- | --- |
 | [audiosnitch](https://github.com/tenox7/audiosnitch) | Monitors which apps are producing audio output |
 | [dufus](https://github.com/tenox7/dufus) | SD card and USB disk image writer |
+| [findwindow](https://github.com/tenox7/findwindow) | Find a window by name and bring it to the front |
 | [partmount](https://github.com/tenox7/partmount) | Disk image partition mounter |
 | [rarext](https://github.com/tenox7/rarext) | Finder Quick Actions extension for RAR archives |
 | [sabre](https://github.com/tenox7/sabreOSX) | Port of SABRE Fighter Plane Simulator to macOS |
