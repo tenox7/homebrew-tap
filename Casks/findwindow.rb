@@ -1,6 +1,6 @@
 cask "findwindow" do
-  version "1.0.0"
-  sha256 "3a1f096eabea59fe8abc9da0ea97ff0f2c26ad0beade7e6b8f76100724fbd71c"
+  version "1.0.1"
+  sha256 "05a093cef91b7dc847d0c68a44463a55491b04f823fdbec4ee1e6b4425b753f3"
 
   url "https://github.com/tenox7/findwindow/releases/download/#{version}/FindWindow.dmg"
   name "FindWindow"
